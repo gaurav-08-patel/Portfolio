@@ -39,16 +39,16 @@
   padding: 0.8rem 1.4rem;
   border-radius: 999px;
   color: #0b0f14;
-  background: linear-gradient(180deg, #f4f5f7, #dfe4ea);
-  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, #f3f6f8, #dee5eb);
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.18);
   font-weight: 700;
   letter-spacing: -0.03em;
   transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
 }
 
 .btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 16px 25px rgba(255, 255, 255, 0.08);
+  transform: translateY(-1px);
+  box-shadow: 0 12px 20px rgba(15, 23, 42, 0.18);
 }
 
 .btn--secondary {
