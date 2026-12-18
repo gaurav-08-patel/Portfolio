@@ -6,18 +6,18 @@
    <meta name="theme-color" content="#020617" />
    <title>Gaurav Patel | Developer Portfolio</title>
    <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet" />
-   <link rel="stylesheet" href="styles/modern-normalize.css" />
-   <link rel="stylesheet" href="styles/style.css" />
-   <link rel="stylesheet" href="styles/Components/header.css" />
-   <link rel="stylesheet" href="styles/Components/hero.css" />
-   <link rel="stylesheet" href="styles/Components/about.css" />
-   <link rel="stylesheet" href="styles/Components/skills.css" />
-   <link rel="stylesheet" href="styles/Components/featured.css" />
-   <link rel="stylesheet" href="styles/Components/project.css" />
-   <link rel="stylesheet" href="styles/Components/contact.css" />
-   <link rel="stylesheet" href="styles/Components/footer.css" />
-   <link rel="stylesheet" href="styles/Components/mobile-nav.css" />
-   <link rel="stylesheet" href="styles/utils.css" />
+   <link rel="stylesheet" href="styles/modern-normalize.css?v=20261219" />
+   <link rel="stylesheet" href="styles/style.css?v=20261219" />
+   <link rel="stylesheet" href="styles/Components/header.css?v=20261219-2" />
+   <link rel="stylesheet" href="styles/Components/hero.css?v=20261219-hero-6" />
+   <link rel="stylesheet" href="styles/Components/about.css?v=20261219" />
+   <link rel="stylesheet" href="styles/Components/skills.css?v=20261219" />
+   <link rel="stylesheet" href="styles/Components/featured.css?v=20261219" />
+   <link rel="stylesheet" href="styles/Components/project.css?v=20261219" />
+   <link rel="stylesheet" href="styles/Components/contact.css?v=20261219" />
+   <link rel="stylesheet" href="styles/Components/footer.css?v=20261219" />
+   <link rel="stylesheet" href="styles/Components/mobile-nav.css?v=20261219" />
+   <link rel="stylesheet" href="styles/utils.css?v=20261219" />
  </head>
  <body>
    <div class="mobile-nav">
@@ -69,30 +69,26 @@
    <main id="top">
      <section class="hero container section">
        <div class="hero__content">
-         <p class="eyebrow">Frontend developer • full-stack learner • DevOps enthusiast</p>
-         <h1 class="hero__title">I build practical web experiences that are clean, useful, and ready to ship.</h1>
-         <p class="hero__desc">
-           I’m Gaurav Patel, a Computer Science student at Chennai Institute of Technology who enjoys building web applications and exploring how software works from the frontend to the infrastructure behind it. I’m especially interested in frontend and full-stack development, with hands-on experience in React and JavaScript, and I’m also learning backend development, databases, and deployment workflows.
+         <p class="hero__eyebrow">
+           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+             <path d="m12 3 1.8 6.2L20 11l-6.2 1.8L12 19l-1.8-6.2L4 11l6.2-1.8L12 3Z"/>
+             <path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/>
+           </svg>
+           <span>Introduction</span>
          </p>
+         <h1 class="hero__title">I’m Gaurav Patel, a frontend developer building full-stack applications.</h1>
          <div class="hero__actions">
-           <a href="#work" class="btn">View projects</a>
+           <a href="#work" class="btn">My projects</a>
            <a href="#contact" class="btn btn--secondary">Let’s talk</a>
          </div>
-         <ul class="hero__meta" aria-label="Core interests">
-           <li>React</li>
-           <li>JavaScript</li>
-           <li>Node.js</li>
-           <li>Docker</li>
-         </ul>
        </div>
-
-       <div class="hero__visual" aria-label="Profile illustration and contact summary">
+       <div class="hero__visual" aria-label="Profile photo and deployment experience">
          <div class="hero__image-wrap">
-           <img class="hero__img" src="Pics/gaurav.jpg" alt="Gaurav Patel portrait" />
+           <img class="hero__img" src="Pics/gaurav.jpg" alt="Gaurav Patel" />
          </div>
          <div class="hero__card">
-           <span class="hero__card-label">Currently learning</span>
-           <strong>Docker • Linux • Nginx • Deployment</strong>
+           <span class="hero__card-label">Deployment experience</span>
+           <strong>AWS · EC2 · Multi-region</strong>
          </div>
        </div>
      </section>
@@ -136,61 +132,64 @@
      <section class="skills container section" id="skills">
        <div class="section-heading">
          <p class="eyebrow eyebrow--accent">Skills</p>
-         <h2>Tools and technologies I work with</h2>
+         <h2>Tools and technologies I’ve worked with</h2>
        </div>
 
-       <div class="skills__grid">
-         <article class="skill-group">
-           <h3>Frontend Development</h3>
-           <ul>
-             <li>HTML5</li>
-             <li>CSS3</li>
-             <li>JavaScript</li>
-             <li>React.js</li>
-             <li>Responsive Web Design</li>
+       <div class="skills__groups">
+         <section class="skill-group" aria-labelledby="skills-frontend">
+           <h3 id="skills-frontend">Frontend</h3>
+           <ul class="skill-group__items">
+             <li class="skill-tile"><img src="Pics/tech-stack/html5.svg" alt="" aria-hidden="true"><span>HTML5</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/css3.svg" alt="" aria-hidden="true"><span>CSS3</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/javascript.svg" alt="" aria-hidden="true"><span>JavaScript</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/typescript.svg" alt="" aria-hidden="true"><span>TypeScript</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/react.svg" alt="" aria-hidden="true"><span>React</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/nextjs.svg" alt="" aria-hidden="true" class="skill-tile__icon--mono"><span>Next.js</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/responsive.svg" alt="" aria-hidden="true" class="skill-tile__icon--mono"><span>Responsive design</span></li>
            </ul>
-         </article>
+         </section>
 
-         <article class="skill-group">
-           <h3>Backend Development</h3>
-           <ul>
-             <li>Node.js</li>
-             <li>Express.js</li>
-             <li>REST APIs</li>
-             <li>Socket.IO</li>
+         <section class="skill-group" aria-labelledby="skills-backend">
+           <h3 id="skills-backend">Backend</h3>
+           <ul class="skill-group__items">
+             <li class="skill-tile"><img src="Pics/tech-stack/nodejs.svg" alt="" aria-hidden="true"><span>Node.js</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/express.svg" alt="" aria-hidden="true" class="skill-tile__icon--mono"><span>Express.js</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/rest-api.svg" alt="" aria-hidden="true" class="skill-tile__icon--mono"><span>REST APIs</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/socketio.svg" alt="" aria-hidden="true" class="skill-tile__icon--mono"><span>Socket.IO</span></li>
            </ul>
-         </article>
+         </section>
 
-         <article class="skill-group">
-           <h3>Databases</h3>
-           <ul>
-             <li>MongoDB</li>
-             <li>MySQL</li>
-             <li>Redis</li>
+         <section class="skill-group" aria-labelledby="skills-databases">
+           <h3 id="skills-databases">Databases</h3>
+           <ul class="skill-group__items">
+             <li class="skill-tile"><img src="Pics/tech-stack/mongodb.svg" alt="" aria-hidden="true"><span>MongoDB</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/mysql.svg" alt="" aria-hidden="true"><span>MySQL</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/redis.svg" alt="" aria-hidden="true"><span>Redis</span></li>
            </ul>
-         </article>
+         </section>
 
-         <article class="skill-group">
-           <h3>DevOps & Infrastructure</h3>
-           <ul>
-             <li>Docker</li>
-             <li>Docker Compose</li>
-             <li>Linux (Ubuntu and Fedora)</li>
-             <li>Nginx</li>
-             <li>Docker Hub</li>
-             <li>GitHub</li>
-             <li>GitHub Actions (learning)</li>
+         <section class="skill-group" aria-labelledby="skills-infrastructure">
+           <h3 id="skills-infrastructure">DevOps &amp; infrastructure</h3>
+           <ul class="skill-group__items">
+             <li class="skill-tile"><img src="Pics/tech-stack/docker.svg" alt="" aria-hidden="true"><span>Docker</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/linux.svg" alt="" aria-hidden="true"><span>Linux</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/ubuntu.svg" alt="" aria-hidden="true"><span>Ubuntu</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/fedora.svg" alt="" aria-hidden="true"><span>Fedora</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/nginx.svg" alt="" aria-hidden="true"><span>Nginx</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/github-actions.svg" alt="" aria-hidden="true"><span>GitHub Actions</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/aws.svg" alt="" aria-hidden="true"><span>AWS</span></li>
            </ul>
-         </article>
+         </section>
 
-         <article class="skill-group">
-           <h3>Other Tools</h3>
-           <ul>
-             <li>Git</li>
-             <li>VS Code</li>
-             <li>Vite</li>
+         <section class="skill-group" aria-labelledby="skills-tools">
+           <h3 id="skills-tools">Tools</h3>
+           <ul class="skill-group__items">
+             <li class="skill-tile"><img src="Pics/tech-stack/github.svg" alt="" aria-hidden="true" class="skill-tile__icon--mono"><span>GitHub</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/git.svg" alt="" aria-hidden="true"><span>Git</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/vscode.svg" alt="" aria-hidden="true"><span>VS Code</span></li>
+             <li class="skill-tile"><img src="Pics/tech-stack/vite.svg" alt="" aria-hidden="true"><span>Vite</span></li>
            </ul>
-         </article>
+         </section>
        </div>
      </section>
 
@@ -230,6 +229,8 @@
                <li>Redis</li>
                <li>Docker</li>
                <li>Nginx</li>
+               <li>AWS EC2</li>
+               <li>AWS load balancer</li>
              </ul>
            </div>
            <div>
@@ -241,7 +242,9 @@
                <li>Worked with multiple backend replicas.</li>
                <li>Integrated Redis for Socket.IO communication across backend replicas.</li>
                <li>Configured container health checks and restart policies.</li>
-               <li>Practiced deployment on an Ubuntu virtual machine.</li>
+               <li>Deployed the project across multiple AWS regions using EC2.</li>
+               <li>Used an AWS load balancer in the deployment architecture.</li>
+               <li>Configured security groups to control instance access.</li>
              </ul>
            </div>
          </div>

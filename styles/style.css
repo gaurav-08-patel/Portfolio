@@ -1,5 +1,5 @@
 :root {
-  --bg: #0b0d10;
+  --bg: #121212;
   --bg-elevated: rgba(17, 21, 26, 0.92);
   --panel: #11161b;
   --panel-soft: #141a1f;
@@ -56,10 +56,10 @@ html {
 }
 
 body {
-transition: background-color 0.25s ease, color 0.25s ease;
-font-family: "General Sans", sans-serif;
-background: linear-gradient(180deg, #0b0d10 0%, #0d1117 100%);
-color: var(--text);
+  transition: background-color 0.25s ease, color 0.25s ease;
+  font-family: "General Sans", sans-serif;
+  background: var(--bg);
+  color: var(--text);
 }
 
 body.light-mode {
